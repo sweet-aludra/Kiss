@@ -1,0 +1,24 @@
+body {
+    background: #ede1d2;
+}
+a {
+    text-decoration: none;
+    color: #5d2510;
+}
+
+.eoInicio {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+#parag {
+    background-color: transparent;
+    border: none;
+    border-bottom: 2px solid #5d2510;
+}
+
+#a1 {
+    display: flex;
+    justify-content: center;
+} 
